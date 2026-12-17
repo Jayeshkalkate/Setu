@@ -1,5 +1,5 @@
 """
-ASGI config for Digital Seva Kendra project.
+ASGI config for Setu project.
 
 It exposes the ASGI callable as a module-level variable named ``application``.
 

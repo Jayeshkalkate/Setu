@@ -10,7 +10,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <!-- Theme color is updated dynamically via JavaScript -->
     <meta name="theme-color" content="#FFF8EE" id="themeColorMeta" />
-    <title>{% block title %}{% trans "Digital Seva Kendra | Citizen Digital Service Centre" %}{% endblock %}</title>
+    <title>{% block title %}{% trans "Setu | Citizen Digital Service Centre" %}{% endblock %}</title>
 
     <meta name="description" content="{% block description %}{{ seo.site_name }} offers online form filling, government scheme applications, printing, scanning and citizen assistance services.{% endblock %}">
     <meta name="robots" content="{% if seo.noindex %}noindex, nofollow{% else %}index, follow, max-image-preview:large{% endif %}">
@@ -1108,7 +1108,7 @@
         <div class="page-loader-card">
             <div class="loader-brand">
                 <img src="{% static 'images/digital-seva-mark.png' %}" alt="" width="48" height="48">
-                <span>{{ business.business_name|default:"Digital Seva Kendra" }}</span>
+                <span>{{ business.business_name|default:"Setu" }}</span>
             </div>
             <div class="loader-spinner" aria-hidden="true"></div>
             <strong>{% trans "Please wait…" %}</strong>
@@ -1124,7 +1124,7 @@
                 <div class="nav-brand">
                     <a href="{% url 'home' %}" aria-label="Home">
                         <img src="{% static 'images/digital-seva-mark.png' %}" alt="" width="48" height="48" loading="lazy">
-                        <span class="brand-highlight">{{ business.business_name|default:"Digital Seva Kendra" }}</span>
+                        <span class="brand-highlight">{{ business.business_name|default:"Setu" }}</span>
                     </a>
                 </div>
 

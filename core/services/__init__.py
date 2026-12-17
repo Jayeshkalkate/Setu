@@ -1,1 +1,1 @@
-"""Domain services for Digital Seva Kendra workflows."""
+"""Domain services for Setu workflows."""

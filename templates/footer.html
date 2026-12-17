@@ -13,7 +13,7 @@
             {% if business.business_name %}
               {{ business.business_name }}
             {% else %}
-              {{ business.business_name|default:"Digital Seva Kendra" }}
+              {{ business.business_name|default:"Setu" }}
             {% endif %}
           </div>
         </div>
@@ -69,7 +69,7 @@
 
     <div class="footer-safety-note">
       <p><strong>{% trans "Stay safe online:" %}</strong> {% trans "Never share your UPI PIN, banking password or account password. Read OTP prompts carefully and enter an OTP yourself only when you understand the action." %}</p>
-      <p><strong>{% trans "Please note:" %}</strong> {% trans "Digital Seva Kendra is an independent digital service centre, not a government department. Government offices make the final decisions on applications, approvals, official fees and processing times." %}</p>
+      <p><strong>{% trans "Please note:" %}</strong> {% trans "Setu is an independent digital service centre, not a government department. Government offices make the final decisions on applications, approvals, official fees and processing times." %}</p>
     </div>
 
     <!-- Social Icons Row -->
@@ -98,7 +98,7 @@
       <p>
         {% now "Y" as current_year %}
         
-          &copy; {% now "Y" %} {{ business.business_name|default:"Digital Seva Kendra" }}. {% trans "All rights reserved." %}
+          &copy; {% now "Y" %} {{ business.business_name|default:"Setu" }}. {% trans "All rights reserved." %}
         
       </p>
       <p class="developer-credit">

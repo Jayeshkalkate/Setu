@@ -113,7 +113,7 @@ pip-wheel-metadatabackups/
 
 applications/
 
-# The selected Digital Seva Kendra identity assets are required source files.
+# The selected Setu identity assets are required source files.
 !static/images/digital-seva-mark.png
 !loader/digital-seva-mark.png
 !static/images/placeholder.png

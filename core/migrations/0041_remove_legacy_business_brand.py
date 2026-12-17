@@ -12,11 +12,11 @@ def remove_legacy_business_brand(apps, schema_editor):
         changed = []
 
         if LEGACY_BRAND.search(info.business_name or ""):
-            info.business_name = "Digital Seva Kendra"
+            info.business_name = "Setu"
             changed.append("business_name")
 
         if LEGACY_BRAND.search(info.welcome_message or ""):
-            info.welcome_message = LEGACY_BRAND.sub("Digital Seva Kendra", info.welcome_message)
+            info.welcome_message = LEGACY_BRAND.sub("Setu", info.welcome_message)
             changed.append("welcome_message")
 
         if info.logo:

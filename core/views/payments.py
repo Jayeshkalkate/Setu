@@ -501,7 +501,7 @@ def download_receipt(request, app_id):
     # ---- Header ----
     logo_path = os.path.join(settings.BASE_DIR, "static", "images", "digital-seva-mark.png")
     logo_img = Image(logo_path, width=0.9*inch, height=0.9*inch, mask="auto")
-    business_title = business.business_name if business else "Digital Seva Kendra"
+    business_title = business.business_name if business else "Setu"
     header_data = [[logo_img, Paragraph(f"<b>{business_title}</b>", brand_style)]]
     header_table = Table(header_data, colWidths=[1.2*inch, 4.8*inch])
     header_table.setStyle(TableStyle([
@@ -644,7 +644,7 @@ def download_receipt(request, app_id):
     story.append(Paragraph(f"Verified on: {timezone.now().strftime('%d %b %Y %I:%M %p')}", footer_style))
     support_email = business.email if business and business.email else 'the center'
     story.append(Paragraph(f"For support, contact us at {support_email}", footer_style))
-    story.append(Paragraph(f"© {timezone.now().year} {business.business_name if business else 'Digital Seva Kendra'}. All rights reserved.", footer_style))
+    story.append(Paragraph(f"© {timezone.now().year} {business.business_name if business else 'Setu'}. All rights reserved.", footer_style))
 
     doc.build(story)
     buffer.seek(0)

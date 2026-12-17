@@ -101,7 +101,7 @@ def send_payment_confirmation(application):
     try:
         charge = get_service_charge(application.service)
         amount = application.total_paid or (charge.charge if charge else 0)
-        business_name = get_business().business_name if get_business() else 'Digital Seva Kendra'
+        business_name = get_business().business_name if get_business() else 'Setu'
 
         send_mail(
             subject=f"Payment Confirmed - Application #{application.id}",

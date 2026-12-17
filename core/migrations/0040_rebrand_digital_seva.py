@@ -7,10 +7,10 @@ def rebrand_business_info(apps, schema_editor):
     for info in BusinessInfo.objects.all().iterator():
         changed = []
         if "digital-seva-kendra" in (info.business_name or "").lower():
-            info.business_name = "Digital Seva Kendra"
+            info.business_name = "Setu"
             changed.append("business_name")
         if "digital-seva-kendra" in (info.welcome_message or "").lower():
-            info.welcome_message = re.sub("digital-seva-kendra", "Digital Seva Kendra", info.welcome_message, flags=re.IGNORECASE)
+            info.welcome_message = re.sub("digital-seva-kendra", "Setu", info.welcome_message, flags=re.IGNORECASE)
             changed.append("welcome_message")
         # The project now uses one code-managed static logo everywhere.
         if info.logo:

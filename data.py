@@ -1,6 +1,6 @@
 """Development data helper.
 
-Production demo/test records were intentionally removed. Configure real Digital Seva Kendra
+Production demo/test records were intentionally removed. Configure real Setu
 business information through the admin dashboard instead of committing customer
 data, credentials, fake reviews, or placeholder payment details.
 """

@@ -1,6 +1,6 @@
-# Digital Seva Kendra notification setup (no Twilio)
+# Setu notification setup (no Twilio)
 
-Digital Seva Kendra sends automated customer status updates and reminders through **Fast2SMS SMS only**.
+Setu sends automated customer status updates and reminders through **Fast2SMS SMS only**.
 
 ## Render environment
 

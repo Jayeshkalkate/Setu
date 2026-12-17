@@ -12,7 +12,7 @@ The model fields listed in that same traceback do **not** include `published`. D
 
 ## Important source/repository mismatch
 
-The supplied Digital Seva Kendra project ZIP does not contain `core/views.py` or a `Scheme` model. Its Django application is `core`, its model is `GovernmentScheme`, and its public homepage is `core.views.home`. That homepage does not issue the invalid `published` query. This means the Render service that produced the logs is running a different code layout or repository revision from this ZIP.
+The supplied Setu project ZIP does not contain `core/views.py` or a `Scheme` model. Its Django application is `core`, its model is `GovernmentScheme`, and its public homepage is `core.views.home`. That homepage does not issue the invalid `published` query. This means the Render service that produced the logs is running a different code layout or repository revision from this ZIP.
 
 Do not try to solve this by adding a `published` field to the supplied project's model: it would not fix the code path in the deployed service, and it would add a database migration without evidence that this field belongs in the schema.
 
@@ -28,7 +28,7 @@ This removes the invalid publication-date filter. If the homepage specifically n
 
 Then commit and push the change to the exact branch connected to the Render web service, confirm the service is building that commit, and deploy. Check the homepage with both `GET /` and `HEAD /` after deployment.
 
-## If you intend to deploy this Digital Seva Kendra ZIP instead
+## If you intend to deploy this Setu ZIP instead
 
 1. Push this project's source to the repository/branch intended for the service.
 2. Confirm Render is connected to that repository and branch, not the older code that has `core/views.py`.

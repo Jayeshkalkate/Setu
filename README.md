@@ -1,4 +1,4 @@
-# Digital Seva Kendra / CSC Center
+# Setu / CSC Center
 
 A Django application for a local CSC/cyber center: public service information, customer accounts, service applications, document uploads, appointments, manual UPI/cash payment verification, receipts, notifications, admin operations, reports, government schemes, jobs, gallery, downloads and reviews.
 
@@ -6,7 +6,7 @@ A Django application for a local CSC/cyber center: public service information, c
 
 The public website and admin dashboard use a calmer, locally familiar visual system: warm sandalwood surfaces, kumkum and saffron accents, and turmeric-gold success states (no green or blue). Light and dark appearance preferences are available. The interface uses larger form controls and touch targets, simpler navigation, a plain-language homepage story, a three-step service guide, and shared loading feedback for navigation and form submissions. The site now includes a persistent English/Hindi/Marathi language selector, with translated shared navigation, footer notices, homepage introduction, sign-in and registration screens, service discovery, service details, application tracking and the customer application list. Database-managed service names/descriptions, uploaded content, most admin screens and some deeper workflow forms still display in the language entered by staff or in their existing default language.
 
-The footer includes practical online-safety guidance and clarifies that Digital Seva Kendra is an independent service centre, not a government department. Government authorities retain control over approvals, official fees and processing times. Hard-coded customer/experience counts were removed from the About page so the site does not publish unverified statistics.
+The footer includes practical online-safety guidance and clarifies that Setu is an independent service centre, not a government department. Government authorities retain control over approvals, official fees and processing times. Hard-coded customer/experience counts were removed from the About page so the site does not publish unverified statistics.
 
 ## Production-ready changes in this version
 
@@ -74,7 +74,6 @@ Customer identity documents are application-private. Use the protected document 
 ## Deployment
 
 **Deployment error triage:** See [`DEPLOYMENT_ERROR_FIX.md`](DEPLOYMENT_ERROR_FIX.md) for the `Cannot resolve keyword 'published' into field` error reported by the Render service and how to verify that Render is deploying this project rather than a different/older repository revision.
-
 
 The included `render.yaml` expects `DATABASE_URL` to be supplied manually. Do not use Render's expiring free Postgres for permanent customer records. Configure Cloudinary and an email provider in the Render environment.
 
@@ -151,6 +150,7 @@ shares and Google Business listings. Deep links work: `…loader…/services/` o
 on the main site after the wake-up.
 
 Notes
+
 - If the Django service URL differs from `https://digital-seva-kendra.onrender.com`, change the
   `SITE` constant at the top of the script in `loader/index.html`.
 - `/healthz/` must stay reachable without login and keep its `Access-Control-Allow-Origin`
@@ -160,7 +160,6 @@ Notes
   (e.g. UptimeRobot, 5-minute interval) pinging `https://digital-seva-kendra.onrender.com/healthz/`.
   Render gives 750 free instance hours per workspace per month; one always-on service uses
   about 744, so this only fits if it is your only free web service.
-
 
 ## Customer workflow upgrades
 
@@ -211,21 +210,20 @@ No green or blue is used anywhere. Colours live in `static/css/citizen-theme.css
 `static/css/dashboard-citizen.css` (admin dashboard). Open `design/palette-preview.html` to preview
 both modes (append `#dark` to the URL for dark mode).
 
-| Role | Light | Dark | Notes |
-|------|-------|------|-------|
-| Page background | `#FFF8EE` sandalwood | `#1B0F12` deep wine | cards `#FFFFFF` / `#2D1B20` |
-| Body text | `#2A1519` | `#FBF1E8` | 16:1 contrast |
-| Primary (links, headings accent) | `#A31D4F` kumkum-rani | `#FF8FB3` | `--neon-magenta` |
-| Accent (focus, highlights) | `#B8470B` saffron | `#FFB15E` | `--neon-cyan` |
-| Button gradient | `#C2490B` → `#A31D4F` | `#B8490E` → `#9E2350` | white text, 4.9:1+ |
-| Success / paid / confirmed | turmeric gold `#FFF3C9` / `#5B4300` | `#3E3314` / `#FFEBAF` | plus a ✓ symbol |
-| Warning / pending | `#FFE7D0` / `#7A3200` | `#4A2A15` / `#FFDDBE` | plus a ⏳ symbol |
-| Error / cancelled | `#FDE3E3` / `#7F1522` | `#4A2024` / `#FFD9DB` | plus a ✕ symbol |
-| Info | plum `#F6E8F7` / `#55205F` | `#3A2340` / `#F0D8F4` | |
+| Role                             | Light                               | Dark                  | Notes                       |
+| -------------------------------- | ----------------------------------- | --------------------- | --------------------------- |
+| Page background                  | `#FFF8EE` sandalwood                | `#1B0F12` deep wine   | cards `#FFFFFF` / `#2D1B20` |
+| Body text                        | `#2A1519`                           | `#FBF1E8`             | 16:1 contrast               |
+| Primary (links, headings accent) | `#A31D4F` kumkum-rani               | `#FF8FB3`             | `--neon-magenta`            |
+| Accent (focus, highlights)       | `#B8470B` saffron                   | `#FFB15E`             | `--neon-cyan`               |
+| Button gradient                  | `#C2490B` → `#A31D4F`               | `#B8490E` → `#9E2350` | white text, 4.9:1+          |
+| Success / paid / confirmed       | turmeric gold `#FFF3C9` / `#5B4300` | `#3E3314` / `#FFEBAF` | plus a ✓ symbol             |
+| Warning / pending                | `#FFE7D0` / `#7A3200`               | `#4A2A15` / `#FFDDBE` | plus a ⏳ symbol            |
+| Error / cancelled                | `#FDE3E3` / `#7F1522`               | `#4A2024` / `#FFD9DB` | plus a ✕ symbol             |
+| Info                             | plum `#F6E8F7` / `#55205F`          | `#3A2340` / `#F0D8F4` |                             |
 
 Legacy variable names (`--neon-cyan`, `--neon-magenta`, ...) are kept so existing templates keep working.
 Every text/background pair meets WCAG AA (4.5:1). Status is never conveyed by colour alone.
-
 
 ## Citizen-facing service catalogue and account profiles
 
@@ -244,10 +242,9 @@ Official portal links are external references. Applicants should confirm current
 
 Customers can add or replace their profile photo from My Profile. JPG, PNG and WebP images are accepted, maximum 5 MB. The profile image is stored through the configured media storage backend.
 
-
 ## Rebranding and compatibility
 
-The public identity is now **Digital Seva Kendra** and the selected text-free symbol is stored at `static/images/digital-seva-mark.png`. The Django Python packages are `config` and `core`. The historical Django app label and PostgreSQL Compose identifiers are intentionally retained so existing tables, migrations, local database volumes, encrypted document files and previously issued receipt QR codes continue to work. They are internal compatibility identifiers, not visible brand names.
+The public identity is now **Setu** and the selected text-free symbol is stored at `static/images/digital-seva-mark.png`. The Django Python packages are `config` and `core`. The historical Django app label and PostgreSQL Compose identifiers are intentionally retained so existing tables, migrations, local database volumes, encrypted document files and previously issued receipt QR codes continue to work. They are internal compatibility identifiers, not visible brand names.
 
 The Render blueprint now uses `digital-seva-kendra` service names. Before deploying, make sure the corresponding Render service hostname exists and update the Google OAuth redirect URI in the Google Cloud console to match the deployed domain.
 
@@ -262,7 +259,6 @@ python manage.py compilemessages -l hi -l mr
 ```
 
 The Docker image installs gettext and compiles these catalogs during the image build. The primary customer-facing journeys listed above are translated. Service names, descriptions and other admin-managed database content remain exactly as entered by the administrator; fully translating those requires storing locale-specific values in the database rather than automatically translating official or customer-entered content.
-
 
 ## Repairing a database created under the old app label
 

@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% load i18n %}
-{% block title %}{% trans "My Applications" %} | Digital Seva Kendra{% endblock %}
+{% block title %}{% trans "My Applications" %} | Setu{% endblock %}
 {% block content %}
 <section class="citizen-page"><div class="citizen-container">
   <header class="citizen-heading"><span class="citizen-eyebrow"><i class="fas fa-folder-open"></i> {% trans "Your service requests" %}</span><h1>{% trans "My Applications" %}</h1><p>{% trans "See the services you have applied for, review payment information and open the latest status details." %}</p><div class="citizen-count">{{ applications.paginator.count }} {% trans "application(s)" %}</div></header>

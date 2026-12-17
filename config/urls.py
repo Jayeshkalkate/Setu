@@ -1,5 +1,5 @@
 """
-URL Configuration for Digital Seva Kendra project.
+URL Configuration for Setu project.
 
 The `urlpatterns` list routes URLs to views. For more information see:
     https://docs.djangoproject.com/en/6.0/topics/http/urls/

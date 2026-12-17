@@ -18,4 +18,4 @@ class Command(BaseCommand):
                 "One or more scheduled tasks failed: "
                 + ", ".join(name for name, _ in failures)
             )
-        self.stdout.write(self.style.SUCCESS("Scheduled Digital Seva Kendra tasks completed."))
+        self.stdout.write(self.style.SUCCESS("Scheduled Setu tasks completed."))

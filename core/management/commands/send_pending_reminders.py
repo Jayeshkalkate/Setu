@@ -21,7 +21,7 @@ class Command(BaseCommand):
             key = f"pending-reminder:{application.pk}:{application.status}:{week_key}"
             sent = send_customer_message(
                 application.phone,
-                f"Digital Seva Kendra reminder: application {application.application_number} for {application.service.name} is still {application.get_status_display()}. Track it at {getattr(settings, 'BASE_URL', '').rstrip('/')}/track-application/",
+                f"Setu reminder: application {application.application_number} for {application.service.name} is still {application.get_status_display()}. Track it at {getattr(settings, 'BASE_URL', '').rstrip('/')}/track-application/",
                 idempotency_key=key,
             )
             app_count += int(sent)
@@ -34,7 +34,7 @@ class Command(BaseCommand):
         for appointment in appointments.iterator():
             sent = send_customer_message(
                 appointment.phone,
-                f"Digital Seva Kendra appointment reminder: {appointment.service.name} on {appointment.appointment_date:%d %b %Y} at {appointment.appointment_time:%I:%M %p}. Please contact us if you need to reschedule.",
+                f"Setu appointment reminder: {appointment.service.name} on {appointment.appointment_date:%d %b %Y} at {appointment.appointment_time:%I:%M %p}. Please contact us if you need to reschedule.",
                 idempotency_key=f"appointment-reminder:{appointment.pk}:{tomorrow.isoformat()}",
             )
             appointment_count += int(sent)

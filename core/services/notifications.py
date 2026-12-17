@@ -103,7 +103,7 @@ def notify_application_status(application, old_status, new_status):
     if not getattr(application, "notification_consent", False):
         return False
     body = (
-        f"Digital Seva Kendra: application {application.application_number} for {application.service.name} "
+        f"Setu: application {application.application_number} for {application.service.name} "
         f"changed from {old_status or 'submitted'} to {new_status}. "
         f"Track: {getattr(settings, 'BASE_URL', '').rstrip('/')}/track-application/"
     )
@@ -125,7 +125,7 @@ def notify_appointment_update(appointment, previous_status=None, *, event="updat
         if previous_status and previous_status != appointment.status:
             lead = f"Your appointment status changed from {previous_status} to {appointment.status}."
     body = (
-        f"Digital Seva Kendra: {lead} Service: {appointment.service.name}. "
+        f"Setu: {lead} Service: {appointment.service.name}. "
         f"Date: {appointment.appointment_date:%d %b %Y}; "
         f"Time: {appointment.appointment_time:%I:%M %p}. Status: {appointment.status}."
     )

@@ -1,13 +1,13 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Digital Seva Kendra\n"
+"Project-Id-Version: Setu\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: mr\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgid "Digital Seva Kendra | Citizen Digital Service Centre"
+msgid "Setu | Citizen Digital Service Centre"
 msgstr "डिजिटल सेवा केंद्र | नागरिक डिजिटल सेवा केंद्र"
 
 msgid "Please wait…"
@@ -160,7 +160,7 @@ msgstr "तुमचा UPI PIN, बँकिंग पासवर्ड कि
 msgid "Please note:"
 msgstr "कृपया लक्षात घ्या:"
 
-msgid "Digital Seva Kendra is an independent digital service centre, not a government department. Government offices make the final decisions on applications, approvals, official fees and processing times."
+msgid "Setu is an independent digital service centre, not a government department. Government offices make the final decisions on applications, approvals, official fees and processing times."
 msgstr "डिजिटल सेवा केंद्र हे स्वतंत्र डिजिटल सेवा केंद्र आहे; शासकीय विभाग नाही. अर्ज, मंजुरी, अधिकृत शुल्क आणि प्रक्रियेच्या कालावधीबाबत अंतिम निर्णय संबंधित शासकीय कार्यालये घेतात."
 
 msgid "All rights reserved."
@@ -289,13 +289,13 @@ msgstr "सुट्टीचे दिवस:"
 msgid "Call us if you have a question or need help before visiting."
 msgstr "काही प्रश्न असल्यास किंवा भेट देण्यापूर्वी मदत हवी असल्यास आम्हाला फोन करा."
 
-msgid "Need help with an online form, application, document, print or scan? Digital Seva Kendra helps you understand the steps and complete your digital work with care, clear guidance and support."
+msgid "Need help with an online form, application, document, print or scan? Setu helps you understand the steps and complete your digital work with care, clear guidance and support."
 msgstr "ऑनलाइन फॉर्म, अर्ज, कागदपत्र, प्रिंट किंवा स्कॅनसाठी मदत हवी आहे का? डिजिटल सेवा केंद्र तुम्हाला प्रक्रिया समजून घेण्यासाठी आणि डिजिटल काम काळजीपूर्वक, स्पष्ट मार्गदर्शन व सहकार्याने पूर्ण करण्यासाठी मदत करते."
 
 msgid "A government form or online application can feel confusing when the instructions are long, documents are not ready, or the website is difficult to use. You should not have to guess what to do next."
 msgstr "सूचना लांब असतील, कागदपत्रे तयार नसतील किंवा संकेतस्थळ वापरणे कठीण असेल तर शासकीय फॉर्म किंवा ऑनलाइन अर्ज गोंधळात टाकू शकतो. पुढे काय करायचे याचा अंदाज तुम्हाला बांधावा लागू नये."
 
-msgid "At Digital Seva Kendra, we help people with everyday digital tasks. We explain the steps, help you prepare the documents required for a service, and guide you while using online portals. You can ask questions before starting and check your application status later."
+msgid "At Setu, we help people with everyday digital tasks. We explain the steps, help you prepare the documents required for a service, and guide you while using online portals. You can ask questions before starting and check your application status later."
 msgstr "डिजिटल सेवा केंद्रात आम्ही दैनंदिन डिजिटल कामांसाठी मदत करतो. आम्ही प्रक्रिया समजावून सांगतो, सेवेसाठी लागणारी कागदपत्रे तयार करण्यात मदत करतो आणि ऑनलाइन पोर्टल वापरताना मार्गदर्शन करतो. सुरुवात करण्यापूर्वी तुम्ही प्रश्न विचारू शकता आणि नंतर अर्जाची स्थिती तपासू शकता."
 
 msgid "Whether you live nearby or travel from a village, our aim is to make digital services easier to understand and more convenient to access."
@@ -334,7 +334,7 @@ msgstr "म्हणतात"
 msgid "Book now"
 msgstr "आता बुक करा"
 
-msgid "Digital Seva Kendra | Local Digital Services & Citizen Help"
+msgid "Setu | Local Digital Services & Citizen Help"
 msgstr "डिजिटल सेवा केंद्र | स्थानिक डिजिटल सेवा आणि नागरिक सहाय्य"
 
 msgid "Our promise"

@@ -41,7 +41,7 @@ def seo(request):
 
     image = request.build_absolute_uri(static("images/digital-seva-mark.png"))
 
-    name = (info.business_name if info else "") or "Digital Seva Kendra"
+    name = (info.business_name if info else "") or "Setu"
     data = {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",

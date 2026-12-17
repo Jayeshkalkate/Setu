@@ -1,5 +1,5 @@
 """
-WSGI config for Digital Seva Kendra project.
+WSGI config for Setu project.
 
 It exposes the WSGI callable as a module-level variable named ``application``.
 
